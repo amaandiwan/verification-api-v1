@@ -89,7 +89,7 @@ public class VerificationService {
         helper.setText(htmlContent, true);
         helper.setTo(toEmail);
         helper.setFrom(fromEmail);
-        helper.setSubject("DFCL Bank | Your One Time Password (OTP) for verification");
+        helper.setSubject("DFCL Bank - Your One Time Password (OTP) for verification");
         mailSender.send(mimeMessage);
     }
 
